@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Your Image</title>
+</head>
+<body>
+    <a href = "/"> Home </a>
+    {% if image_path %}
+        <h2 style="text-align:center;">Your Generated Word:</h2>
+        <img src="{{ url_for('static', filename=image_path) }}" 
+             alt="Generated Word Image" 
+             style="display:block; margin:auto; max-width:100%; border:1px solid #ccc; padding:10px; background:#fff;">
+    
+    {% endif %}
+</body>
+</html>

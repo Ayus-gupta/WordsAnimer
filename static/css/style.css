@@ -1,0 +1,60 @@
+/* style.css */
+
+/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9ff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container for the Vue app */
+#app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navbar styling */
+.navbar-custom {
+    text-align: end;
+    padding: 10px 20px;
+}
+
+/* Form container */
+.form-container {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: rgba(255,255,255,0.85);
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Input spacing */
+.form-container .form-control {
+    margin-bottom: 15px;
+}
+
+/* Submit button */
+#animate-btn {
+    width: 100%;
+}
+
+/* Optional: change theme button */
+#change-theme {
+    margin-bottom: 20px;
+}
+
+/* Add hover effect */
+#change-theme:hover, #animate-btn:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+/* Add responsive effect */
+@media (max-width: 600px) {
+    .form-container {
+        margin: 20px;
+        padding: 15px;
+    }
+}
